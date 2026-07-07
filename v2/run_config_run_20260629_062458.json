@@ -1,0 +1,112 @@
+{
+  "config": {
+    "bots": [
+      {
+        "cooldown_after_loss_min": 10,
+        "direction": "long",
+        "dlp": false,
+        "exit_mode": "trail",
+        "label": "Long Trail",
+        "max_open_positions": 10,
+        "max_trades_per_day": 20,
+        "name": "L_TRAIL",
+        "risk_pct": 0.01,
+        "sizing_mode": "risk_pct",
+        "winner_grad": true
+      },
+      {
+        "cooldown_after_loss_min": 10,
+        "direction": "short",
+        "dlp": false,
+        "exit_mode": "trail",
+        "label": "Short Trail",
+        "max_open_positions": 10,
+        "max_trades_per_day": 20,
+        "name": "S_TRAIL",
+        "risk_pct": 0.01,
+        "sizing_mode": "risk_pct",
+        "winner_grad": true
+      },
+      {
+        "cooldown_after_loss_min": 10,
+        "direction": "long",
+        "dlp": false,
+        "exit_mode": "trail",
+        "label": "Long Ratchet",
+        "max_open_positions": 10,
+        "max_trades_per_day": 20,
+        "name": "L_RATCHET",
+        "ratchet": true,
+        "risk_pct": 0.01,
+        "sizing_mode": "risk_pct",
+        "winner_grad": true
+      },
+      {
+        "cooldown_after_loss_min": 10,
+        "direction": "short",
+        "dlp": false,
+        "exit_mode": "trail",
+        "label": "Short Ratchet",
+        "max_open_positions": 10,
+        "max_trades_per_day": 20,
+        "name": "S_RATCHET",
+        "ratchet": true,
+        "risk_pct": 0.01,
+        "sizing_mode": "risk_pct",
+        "winner_grad": true
+      },
+      {
+        "cooldown_after_loss_min": 10,
+        "direction": "long",
+        "dlp": false,
+        "exit_mode": "trail",
+        "guard_mode": "profit_ladder_05_10",
+        "label": "Long Guard Active",
+        "max_open_positions": 10,
+        "max_trades_per_day": 20,
+        "name": "L_GUARD_05",
+        "risk_pct": 0.01,
+        "sizing_mode": "risk_pct",
+        "winner_grad": true
+      },
+      {
+        "cooldown_after_loss_min": 10,
+        "direction": "short",
+        "dlp": false,
+        "exit_mode": "trail",
+        "guard_mode": "profit_ladder_05_10",
+        "label": "Short Guard Active",
+        "max_open_positions": 10,
+        "max_trades_per_day": 20,
+        "name": "S_GUARD_05",
+        "risk_pct": 0.01,
+        "sizing_mode": "risk_pct",
+        "winner_grad": true
+      }
+    ],
+    "dashboard_interval": 15,
+    "fast_watch_secs": 2,
+    "fixed_risk_pct": 0.01,
+    "leverage": 5,
+    "loop_interval_sec": 30,
+    "max_open_positions": 10,
+    "slippage_pct": 0.0002,
+    "starting_balance": 1000.0,
+    "strategy_version": "momentum_v2_grouped_data_20260628",
+    "symbols": [
+      "BTC/USDT",
+      "ETH/USDT",
+      "SOL/USDT",
+      "AVAX/USDT",
+      "LINK/USDT",
+      "BNB/USDT"
+    ],
+    "taker_fee_pct": 0.0004,
+    "wg_be_r": 1.5,
+    "wg_trail_r": 3.0
+  },
+  "config_hash": "22bb68e520d21fa5",
+  "run_id": "run_20260629_062458",
+  "started_at": "2026-06-29T06:24:58.357012+00:00",
+  "strategy_version": "momentum_v2_grouped_data_20260628"
+}
