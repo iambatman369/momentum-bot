@@ -1,0 +1,16 @@
+SHADOW EXIT COMPARISON (BASE control vs candidate guards)
+==============================================================================
+Honest cost model: fees+slippage on LEVERAGED notional (qty=size*LEV).
+BASE = the real exit. Guards are SHADOW-ONLY; they never touched real trades.
+
+lane              trd    net_R    avgR     PF   g2r  saved  lostRun   giveR
+------------------------------------------------------------------------------
+BASE               62   -76.99  -1.242   0.00     6      0        0    1.06
+GUARD_BE_05        62   -66.22  -1.068   0.00     0      4        0    0.88
+GUARD_GREEN_05     62   -65.62  -1.058   0.01     0      6        0    0.87
+GUARD_LADDER       62   -65.62  -1.058   0.01     0      6        0    0.87
+GUARD_LOOSE        62   -66.02  -1.065   0.00     0      6        0    0.88
+PARTIAL_25         62   -65.62  -1.058   0.01     0      6        0    0.87
+TIME_DECAY         62   -66.22  -1.068   0.00     0      4        0    0.88
+------------------------------------------------------------------------------
+g2r=MFE>=0.5R then closed negative. saved=green saved. lostRun=>=2R MFE given back >2R.

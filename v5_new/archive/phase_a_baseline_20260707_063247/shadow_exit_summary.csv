@@ -1,0 +1,8 @@
+lane,trades,would_exit_early,net_R,avg_R,pf,green_to_red,mfe_ge_0_5_then_neg,mfe_ge_1_then_neg,mfe_ge_2_then_neg,mfe_ge_4_then_neg,saved_green,lost_runner,avg_giveback_R
+BASE,62,0,-76.988,-1.2417,0.0,6,6,2,0,0,0,0,1.0577
+GUARD_BE_05,62,6,-66.216,-1.068,0.0,0,0,0,0,0,4,0,0.8839
+GUARD_GREEN_05,62,6,-65.616,-1.0583,0.009,0,0,0,0,0,6,0,0.8742
+GUARD_LADDER,62,6,-65.616,-1.0583,0.009,0,0,0,0,0,6,0,0.8742
+GUARD_LOOSE,62,6,-66.016,-1.0648,0.003,0,0,0,0,0,6,0,0.8807
+PARTIAL_25,62,6,-65.616,-1.0583,0.009,0,0,0,0,0,6,0,0.8742
+TIME_DECAY,62,6,-66.216,-1.068,0.0,0,0,0,0,0,4,0,0.8839
